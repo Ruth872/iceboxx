@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iceboxx Ice Creams</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/tailwind.css" />
+  <link rel="stylesheet" href="./css/icons.css" />
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+
+  <nav class="fixed top-0 left-0 right-0 z-50 p-4 md:px-40 flex justify-between items-center bg-white">
+    <div class="pl-4 md:pl-0 text-lg font-semibold bg-gradient-to-r from-purple-300 to-blue-500 bg-clip-text text-transparent">
+      The Ice Box 
+    </div>
+  
+    <div class="hidden md:flex gap-6 text-sm font-semibold">
+      <a href="#features" class="hover:text-pink-500">Orders</a>
+      <a href="#features" class="hover:text-pink-500">Services</a>
+      <a href="#about" class="hover:text-pink-500">About</a>
+      <a href="#contact" class="hover:text-pink-500">Contact</a>
+      <a href="#careers" class="hover:text-pink-500">Careers</a>
+    </div>
+  
+    <div class="flex items-center">
+      <a href="tel:+260768123433" class="hidden md:inline-block contact-btn font-medium bg-gradient-to-r from-purple-400 to-blue-800 text-white px-6 py-2 rounded-full hover:from-purple-900 hover:to-blue-900 transition">
+        Contact Us
+      </a>
+      <div onclick="toggleDropdown()" class="block md:hidden text-gray-700 text-2xl cursor-pointer px-4 z-50">
+        <span id="menuIcon">☰</span>
+      </div>
+    </div>
+  </nav>
+  
+  <div id="mobileDropdown" class="fixed top-0 left-0 w-full h-screen bg-white z-40 hidden flex flex-col justify-center items-center space-y-6 text-xl font-semibold text-pink-500 transition-all">
+    <a href="#features" onclick="toggleDropdown()">Orders</a>
+    <a href="#features" onclick="toggleDropdown()">Services</a>
+    <a href="#about" onclick="toggleDropdown()">About</a>
+    <a href="#contact" onclick="toggleDropdown()">Contact</a>
+    <a href="#careers" onclick="toggleDropdown()">Careers</a>
+    <a href="tel:+260768123433" class="mt-4 bg-gradient-to-r from-purple-400 to-blue-800 text-white px-6 py-2 rounded-full hover:from-purple-900 hover:to-blue-900 transition">
+      Contact Us
+    </a>
+  </div>
+  
+  <script>
+    function toggleDropdown() {
+      const menu = document.getElementById("mobileDropdown");
+      const icon = document.getElementById("menuIcon");
+  
+      menu.classList.toggle("hidden");
+  
+      if (menu.classList.contains("hidden")) {
+        icon.textContent = "☰";
+      } else {
+        icon.textContent = "×";
+      }
+    }
+  </script>
+  
+
+
+
+
+
+
+
+
+
+
+
+<center>
+  <section id="home" class="hero-section bg-cover md:bg-contain md:pb-32 pb-2 border-gray-800 from-pink-50 to-blue-50 md:min-h-screen h-min-content cursor-default">
+    <div class="main-hero bg-white pb-0 md:mb-56 mb-28">
+      <div class="pt-28 md:pt-40 pb-20 px-6 md:px-32">
+        <div class="md:max-w-4xl mt-2 md:py-2 md:pt-2">
+          <div class="flex flex-row justify-center">
+   
+          </div>
+          <div class="font-semibold md:text-6xl text-2xl mt-4">
+            <span class="bg-gradient-to-r from-purple-300 to-blue-600 bg-clip-text text-transparent">Take a sip</span>
+            of something
+            <span class="bg-gradient-to-r from-blue-500 to-pink-400 bg-clip-text text-transparent">bold, smooth,</span>
+            and unforgettable — only at The Icebox.
+          </div>
+          
+          
+          <div class="text-lg text-gray-800 font-semibold mt-4">
+            Taste the joy. Made with love, served with happiness.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</center>
+
+
+<section class="section-2 px-6 md:px-48 py-20 bg-white">
+  <div class="text-center">
+    <div class="text-sm uppercase font-semibold text-purple-500">Our Products</div>
+    <div class="text-3xl md:text-4xl font-bold mt-2">Everything Cold, Bold & Refreshing</div>
+    <p class="text-gray-500 max-w-xl mx-auto mt-4 text-base">
+      From premium alcohol to artisan ice cream and ice blocks, Iceboxx has everything to cool you down and lift you up.
+    </p>
+  </div>
+
+  <div class="grid gap-6 mt-12 sm:grid-cols-2 lg:grid-cols-3">
+    
+    <!-- Ice Cream -->
+    <div class="bg-white hover:text-white transition-all shadow p-6 rounded-xl border">
+      <div class="flex items-center gap-2 mb-4 text-purple-500">
+        <h3 class="font-bold text-lg mt-1">Ice Creams</h3>
+      </div>
+      <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+        <li>Premium Handcrafted Flavors</li>
+        <li>Locally Made in Small Batches</li>
+        <li>Fun & Classic Options</li>
+      </ul>
+    </div>
+
+    <!-- Alcohol -->
+    <div class="bg-white hover:text-white transition-all shadow p-6 rounded-xl border">
+      <div class="flex items-center gap-2 mb-4 text-purple-500">
+        <h3 class="font-bold text-lg mt-1">Alcohol</h3>
+      </div>
+      <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+        <li>Cold Beers & Lagers</li>
+        <li>Premium Red & White Wines</li>
+        <li>Spirits & Local Gin</li>
+      </ul>
+    </div>
+
+    <!-- Soft Drinks -->
+    <div class="bg-white hover:text-white transition-all shadow p-6 rounded-xl border">
+      <div class="flex items-center gap-2 mb-4 text-purple-500">
+        <h3 class="font-bold text-lg mt-1">Soft Drinks</h3>
+      </div>
+      <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+        <li>Refreshing Sodas</li>
+        <li>Fruit Juices</li>
+        <li>Chilled Water</li>
+      </ul>
+    </div>
+
+    <!-- Ice Blocks -->
+    <div class="bg-white hover:text-white transition-all shadow p-6 rounded-xl border">
+      <div class="flex items-center gap-2 mb-4 text-purple-500">
+        <h3 class="font-bold text-lg mt-1">Ice Blocks</h3>
+      </div>
+      <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+        <li>Bulk Orders Available</li>
+        <li>Perfect for Coolers</li>
+        <li>Always Frozen Solid</li>
+      </ul>
+    </div>
+
+    <!-- Mobile Trucks -->
+    <div class="bg-white hover:text-white transition-all shadow p-6 rounded-xl border">
+      <div class="flex items-center gap-2 mb-4 text-purple-500">
+        <h3 class="font-bold text-lg mt-1">Mobile Service</h3>
+      </div>
+      <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+        <li>Book for Events</li>
+        <li>Mobile Ice Cream & Drinks</li>
+        <li>Cold & Reliable</li>
+      </ul>
+    </div>
+
+    <!-- Merch -->
+    <div class="bg-white hover:text-white transition-all shadow p-6 rounded-xl border">
+      <div class="flex items-center gap-2 mb-4 text-purple-500">
+        <h3 class="font-bold text-lg mt-1">Merch & Gifts</h3>
+      </div>
+      <ul class="text-sm text-gray-600 space-y-1 list-disc list-inside">
+        <li>T-shirts, Caps & Totes</li>
+        <li>Gift Cards</li>
+        <li>Franchise Info</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<!-- FLAVORS SECTION -->
+<section id="flavors" class="px-6 md:px-36 py-20 bg-white">
+  <div class="text-center mb-12">
+    <div class="text-sm uppercase font-semibold text-pink-500">ICE CREAM FLAVORS</div>
+    <h2 class="text-3xl md:text-4xl font-bold mt-2">Vanilla, Chocolate & Mixed — Iconic Ice Cream Moments</h2>
+    <p class="text-gray-500 max-w-xl mx-auto mt-4 text-base">
+      Discover the timeless trio: smooth Vanilla, rich Chocolate, and the best of both with our Mixed Flavor. Handcrafted, chilled, and unforgettable.
+    </p>
+  </div>
+
+  <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="bg-white shadow-lg rounded-2xl overflow-hidden border hover:shadow-xl transition">
+      <img src="image/vanila2.jpg" alt="Vanilla Flavor" class="w-full h-64 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-pink-500">Vanilla Flavor</h3>
+        <p class="text-gray-600 text-sm mt-2">Creamy, dreamy, and simple — classic vanilla that never goes out of style.</p>
+      </div>
+    </div>
+
+    <div class="bg-white shadow-lg rounded-2xl overflow-hidden border hover:shadow-xl transition">
+      <img src="image/choco2.jpg" alt="Chocolate Flavor" class="w-full h-64 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-pink-500">Chocolate Flavor</h3>
+        <p class="text-gray-600 text-sm mt-2">Rich, smooth cocoa magic in every scoop — a chocolate lover’s dream.</p>
+      </div>
+    </div>
+
+    <div class="bg-white shadow-lg rounded-2xl overflow-hidden border hover:shadow-xl transition">
+      <img src="image/mixed2.jpg" alt="Mixed Flavor" class="w-full h-64 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-pink-500">Mixed Flavor</h3>
+        <p class="text-gray-600 text-sm mt-2">The perfect swirl of chocolate and vanilla — double the delight, double the flavor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section-2 px-6 md:px-36  py-10">
+  <div class="flex flex-col lg:flex-row items-center gap-10">
+    <div class="w-full lg:w-1/2 p-2 text-center lg:text-left">
+      <div class="text-7xl md:text-7xl font-semibold leading-tight">
+        Frozen For<br />
+        <span class="bg-gradient-to-r from-purple-300 to-blue-500 bg-clip-text text-transparent">Everyone</span>
+      </div>
+      <div class="text-lg font-semibold text-gray-700 mt-4 max-w-xl mx-auto lg:mx-0">
+        From classic vanilla to chocolate, we make flavors that make you smile.
+      </div>
+    </div>
+    <div class="w-full lg:w-1/2 p-2">
+      <img class="rounded-3xl object-cover h-96 w-full" src="./image/h.jpg" alt="Ice Cream Flavors" />
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section-2 flavours px-6 md:px-20 lg:px-48 py-20 md:pb-64 bg-blue-50">
+  <div class="text-center">
+    <div class="text-sm font-semibold text-pink-200">A Surprise For You</div>
+    <div class="text-3xl text-white sm:text-4xl font-bold mt-2">What's New From The Icebox</div>
+    <p class="text-gray-100 max-w-xl mx-auto mt-4 text-sm sm:text-base">
+      We go beyond cold treats — from deliveries to event setups, Icebox brings the chill wherever you need it.
+    </p>
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-4 mt-10 text-sm font-medium text-pink-500">
+    <div class="bg-white px-4 py-2 rounded-full shadow">Mobile Ice Cream Truck</div>
+    <div class="bg-white px-4 py-2 rounded-full shadow">Event Catering</div>
+    <div class="bg-white px-4 py-2 rounded-full shadow">Alcohol Delivery</div>
+    <div class="bg-white px-4 py-2 rounded-full shadow">Ice Block Supply</div>
+    <div class="bg-white px-4 py-2 rounded-full shadow">Wholesale Orders</div>
+  </div>
+</section>
+
+<section id="testimonials" class=" section-2 px-6 md:px-20 lg:px-28 py-20 bg-white">
+</section>
+
+<section id="alcohol" class="px-6 md:px-36 py-20 bg-white">
+  <div class="text-center mb-12">
+    <div class="text-sm uppercase font-semibold text-pink-500">ALCOHOL SELECTION</div>
+    <h2 class="text-3xl md:text-4xl font-bold mt-2">Whiskey, Wine & Cocktails — Chill Moments Begin Here</h2>
+    <p class="text-gray-500 max-w-xl mx-auto mt-4 text-base">
+      Explore a curated collection of premium beverages — perfect for every vibe. Smooth, bold, and ready to serve.
+    </p>
+  </div>
+
+  <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="bg-white shadow-lg rounded-2xl overflow-hidden border hover:shadow-xl transition">
+      <img src="image/person1.jpg" alt="Premium Whiskey" class="w-full h-64 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-700">Premium Alcohol</h3>
+        <p class="text-gray-600 text-sm mt-2">Aged to perfection, delivering deep flavor and warmth in every sip.</p>
+      </div>
+    </div>
+
+    <div class="bg-white shadow-lg rounded-2xl overflow-hidden border hover:shadow-xl transition">
+      <img src="image/alc1.jpg" alt="Fine Red Wine" class="w-full h-64 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-700">Fine Red Wine</h3>
+        <p class="text-gray-600 text-sm mt-2">Elegant, smooth, and rich — pairs perfectly with any moment.</p>
+      </div>
+    </div>
+
+    <div class="bg-white shadow-lg rounded-2xl overflow-hidden border hover:shadow-xl transition">
+      <img src="image/drink1.jpg" alt="Chilled Cocktails" class="w-full h-64 object-cover">
+      <div class="p-6">
+        <h3 class="text-xl font-bold text-gray-700">Chilled Beverages </h3>
+        <p class="text-gray-600 text-sm mt-2">Refreshing blends of spirits and mixers — ready-to-serve fun for any gathering.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="bg-gray-900 text-white px-6 md:px-20 py-16 mt-10">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+    <div>
+      <h4 class="text-xl font-bold mb-4 text-pink-400">Icebox</h4>
+      <p class="text-sm text-gray-300 leading-relaxed">
+        Always chilled. Always ready. Your ultimate stop for ice cream, beer, spirits, and all things refreshingly cold in Kitwe, Zambia.
+      </p>
+    </div>
+    <div>
+      <h4 class="text-lg font-semibold mb-4 text-pink-400">Quick Links</h4>
+      <ul class="space-y-2 text-sm text-gray-300">
+        <li><a href="#home" class="hover:text-white">Home</a></li>
+        <li><a href="#flavors" class="hover:text-white">Flavors</a></li>
+        <li><a href="#about" class="hover:text-white">About Us</a></li>
+        <li><a href="#contact" class="hover:text-white">Contact</a></li>
+        <li><a href="#careers" class="hover:text-white">Careers</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-lg font-semibold mb-4 text-pink-400">Contact</h4>
+      <ul class="space-y-2 text-sm text-gray-300">
+        <li>Kwacha East, Kitwe, Zambia</li>
+        <li>+260 768 123 433</li>
+        <li>icebox@gamil.com</li>
+        <li class="mt-2">Open Daily: 09:00 - 22:00</li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-lg font-semibold mb-4 text-pink-400">Follow Us</h4>
+      <div class="flex space-x-4 text-xl text-gray-300">
+        <a href="#" class="hover:text-white">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M9.19795 21.5H13.198V13.4901H16.8021L17.198 9.50977H13.198V7.5C13.198 6.94772 13.6457 6.5 14.198 6.5H17.198V2.5H14.198C11.4365 2.5 9.19795 4.73858 9.19795 7.5V9.50977H7.19795L6.80206 13.4901H9.19795V21.5Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <a href="#" class="hover:text-white">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7ZM9 12C9 13.6569 10.3431 15 12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12Z"
+              fill="currentColor"
+            />
+            <path
+              d="M18 5C17.4477 5 17 5.44772 17 6C17 6.55228 17.4477 7 18 7C18.5523 7 19 6.55228 19 6C19 5.44772 18.5523 5 18 5Z"
+              fill="currentColor"
+            />
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M5 1C2.79086 1 1 2.79086 1 5V19C1 21.2091 2.79086 23 5 23H19C21.2091 23 23 21.2091 23 19V5C23 2.79086 21.2091 1 19 1H5ZM19 3H5C3.89543 3 3 3.89543 3 5V19C3 20.1046 3.89543 21 5 21H19C20.1046 21 21 20.1046 21 19V5C21 3.89543 20.1046 3 19 3Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <a href="#" class="hover:text-white">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              fill-rule="evenodd"
+              clip-rule="evenodd"
+              d="M8 3C9.10457 3 10 3.89543 10 5V8H16C17.1046 8 18 8.89543 18 10C18 11.1046 17.1046 12 16 12H10V14C10 15.6569 11.3431 17 13 17H16C17.1046 17 18 17.8954 18 19C18 20.1046 17.1046 21 16 21H13C9.13401 21 6 17.866 6 14V5C6 3.89543 6.89543 3 8 3Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <a href="#" class="hover:text-white">
+          <i class="si-tablet"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="mt-12 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+    &copy; 2025 - The Icebox. All rights reserved.
+  </div>
+</footer>
+
+
